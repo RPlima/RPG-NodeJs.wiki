@@ -4,7 +4,7 @@
 * Cada jogador deve ter um nome único que deve ser sua identificação.
 
 ## Status
-Os status do jogador são constituídos pelos atributos como: Life Points/Vida, Experiência, Ataque e Defesa.
+Os status do jogador são constituídos pelos atributos como: Life Points/Vida, Experiência, Nível/Level, Ataque e Defesa.
 
 ### Life Points
 * Todo player irá possuir life points (vida).
