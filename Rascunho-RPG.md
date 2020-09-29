@@ -13,6 +13,7 @@ Os status do jogador são constituídos pelos atributos como: Life Points/Vida, 
 * Todo player começa com 100 de vida.
 
 ### Experiência
+* Todo Player começa com Nível/Level igual a 0.
 * O player terá níveis de experiência, que irá subir caso ele mate um monstro ou faça uma quest.  
 * A cada nível aumentado, o player irá receber um aumento em seus status.
 * Cada nível terá um checkpoint como marcador para o próximo nível e sua experiência vai aumentar 1.5X a cada nível do jogador. Exemplo: nível 1 = 
