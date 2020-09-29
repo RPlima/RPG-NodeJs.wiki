@@ -3,12 +3,6 @@
 # Player
 * Cada jogador deve ter um nome único que deve ser sua identificação.
 
-## Inventário
-* Os jogadores terão um único inventário não compartilhado do qual guardarão seus itens.
-* Itens equipados vão estar no inventário com status de equipado.
-* Cada jogador poderá equipar itens e aumentar seus status com eles.
-* O inventário, por padrão, vai possuir um saco de moedas/gold. Assim sendo, irá guardar as moedas recebidas.
-
 ## Status
 Os status do jogador são constituídos pelos atributos como: Life Points/Vida, Experiência, Ataque e Defesa.
 
